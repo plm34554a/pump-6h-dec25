@@ -53,6 +53,10 @@ MAX_DUMP_SHARE = 0.18       # outside sells / outside buys
 # of mediocre launches that dragged the whole book negative; 8 keeps only
 # the cleanest shapes and turned the dev result positive.  A 25-slot hold
 # likewise beat 10/18 slots -- winners needed a little longer to pay.
+# Caution: the dev gain was concentrated in the top few coins, so this bar
+# is deliberately not lowered for more volume -- extra mediocre entries
+# cost more in stop-losses than they add in occasional winners, and the
+# paced probes below already cover the distinct-coin guardrail cheaply.
 MIN_SCORE = 8               # points a launch needs (see launch_score)
 
 STAKE = 90_000_000          # 0.09 SOL aimed at each main position
